@@ -23,16 +23,19 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: August 2026</p>
+    <p class="updated">Last updated: October 2026</p>
 
     <h2>Data Collection</h2>
     <p>Sprint Coach Analysis collects workout data that you manually enter, including sprint times, distances, splits, drill entries, stride data, and training sessions. The app optionally requests location access to fetch weather conditions (temperature, wind speed, humidity) for your training sessions. If granted, your GPS coordinates are stored with the workout session and sent to a weather API service to retrieve conditions. Location is only accessed when you create a new session and can be skipped by entering a location name manually. No HealthKit data, camera, microphone, or other device sensor data is accessed.</p>
 
     <h2>Data Storage</h2>
-    <p>Your workout data is stored locally on your device using Apple's SwiftData framework. User profile data is stored in UserDefaults. No workout data is sent to external servers or cloud services. When location-based weather fetch is used, your GPS coordinates are stored on-device with the workout session for map display in session detail, and are sent to the Open-Meteo weather API to retrieve conditions — this data is used only for the weather request and is not shared with any other party.</p>
+    <p>Your workout data is stored locally on your device using Apple's SwiftData framework. User profile data is stored in UserDefaults. If you are signed in to iCloud, your sessions and analysis results are also synced privately between your own devices using Apple's CloudKit — this data lives in your private iCloud database and is visible only to you. If iCloud is unavailable, the app continues to save data on-device. When location-based weather fetch is used, your GPS coordinates are stored on-device with the workout session for map display in session detail, and are sent to the Open-Meteo weather API to retrieve conditions — this data is used only for the weather request and is not shared with any other party.</p>
+
+    <h2>Leaderboard (Optional)</h2>
+    <p>Sprint Coach Analysis offers an opt-in leaderboard. If you choose to post a race result, your chosen display name, race time, event, sex division, timing method, and country are published to a public iCloud (CloudKit) database operated by Apple, where they are visible to all users of the app. Participation is entirely optional — nothing is posted unless you explicitly opt in and submit a result. You can withdraw at any time in Settings, which removes your existing entries from the public leaderboard. You can also report entries you believe are objectionable; reported content may be reviewed and removed at our discretion.</p>
 
     <h2>Data Sharing</h2>
-    <p>We do not share your personal data with third parties. All your workout data remains private on your device. The Share Performance feature generates an image or file that you choose to share — no data is transmitted automatically.</p>
+    <p>We do not share your personal data with third parties. With the exception of leaderboard entries you explicitly choose to publish (described above), all your workout data remains private on your device and in your private iCloud database. The Share Performance feature generates an image or file that you choose to share — no data is transmitted automatically.</p>
 
     <h2>Location Access</h2>
     <p>Sprint Coach Analysis may request location access (NSLocationWhenInUseUsageDescription) to automatically fetch weather conditions for your training sessions. Location access is optional — you can decline and enter a location name manually. When used, your GPS coordinates are stored on your device with the workout session for map display in session detail, and are sent to the Open-Meteo weather API to retrieve temperature, wind, and humidity data. Your location is not shared with any other third party and is never transmitted except for the one-time weather request.</p>
@@ -44,7 +47,7 @@
     <p>If you enable workout reminders, Sprint Coach Analysis uses local notifications on your device to remind you to log your sessions. These notifications are processed entirely on-device and are not sent from any server.</p>
 
     <h2>Data Deletion</h2>
-    <p>You can delete all your data at any time by going to Settings &gt; Reset All Data. This permanently removes all workouts, profile information, and settings from your device.</p>
+    <p>You can delete all your data at any time by going to Settings &gt; Reset All Data. This permanently removes all workouts, profile information, and settings from your device. Leaderboard entries are removed separately by turning off the leaderboard or using "Remove My Leaderboard Entries" in Settings — your display name and results are then deleted from the public database.</p>
 
     <h2>Subscription and Trial</h2>
     <p>Sprint Coach Analysis Pro offers a 1-week free trial, then monthly and annual subscription options. If you do not subscribe after the trial, you will continue to have access to free features including manual workout entry, sprint analysis, and workout history. Pro features such as advanced charts, trends, and export will be locked. Your workout data is never deleted when the trial expires. Subscribing to Sprint Coach Analysis Pro gives you access to advanced features but does not change our data collection or privacy practices.</p>
